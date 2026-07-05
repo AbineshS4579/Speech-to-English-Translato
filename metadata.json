@@ -1,0 +1,10 @@
+{
+  "name": "Speech to English Translator",
+  "description": "Translate spoken voice in any language into fluent, natural English in real-time, featuring continuous conversation mode, Text-to-Speech playback, history, and export options.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
